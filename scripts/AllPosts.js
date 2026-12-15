@@ -1074,7 +1074,13 @@ export class AllPosts {
                     "show": true,
                     "intro": "一个马戏团的小丑突然出现在台前，十分卖力地插科打诨",
                     "introEnglish": "A circus clown suddenly appeared at the front of the stage, putting great effort into his antics and banter.",
-                  },
+                  }, {
+                    "title": "小作文-4",
+                    "titleEnglish": "Essay-4",
+                    "show": true,
+                    "intro": "爹味老登，绝对真理",
+                    "introEnglish": "",
+                  }
                 ]
             },
             {
